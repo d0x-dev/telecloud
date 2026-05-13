@@ -219,8 +219,8 @@ fun CloudRoot(bridge: TelegramBridge) {
     val cloudPrefs = remember { context.getSharedPreferences(CLOUD_PREFS, Context.MODE_PRIVATE) }
     val snackbar = remember { SnackbarHostState() }
 
-    var apiId by remember { mutableStateOf("29612794") }
-    var apiHash by remember { mutableStateOf("6edc1a58a202c9f6e62dc98466932bad") }
+    var apiId by remember { mutableStateOf(loginPrefs.getString(KEY_API_ID, "") ?: "") }
+    var apiHash by remember { mutableStateOf(loginPrefs.getString(KEY_API_HASH, "") ?: "") }
     var phone by remember { mutableStateOf(loginPrefs.getString(KEY_PHONE, "") ?: "") }
     var code by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }

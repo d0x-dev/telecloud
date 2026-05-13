@@ -28,10 +28,13 @@ android {
             if (localPropertiesFile.exists()) {
                 localProperties.load(java.io.FileInputStream(localPropertiesFile))
             }
-            storeFile = file("C:/Signs/extremescan")
-            storePassword = localProperties.getProperty("KEYSTORE_PASSWORD") ?: ""
-            keyAlias = "key0"
-            keyPassword = localProperties.getProperty("KEY_PASSWORD") ?: ""
+            val keyPath = localProperties.getProperty("KEYSTORE_PATH") ?: ""
+            if (keyPath.isNotEmpty()) {
+                storeFile = file(keyPath)
+                storePassword = localProperties.getProperty("KEYSTORE_PASSWORD") ?: ""
+                keyAlias = localProperties.getProperty("KEY_ALIAS") ?: ""
+                keyPassword = localProperties.getProperty("KEY_PASSWORD") ?: ""
+            }
         }
     }
 
