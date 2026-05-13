@@ -4,37 +4,6 @@ A powerful, efficient, and deeply integrated Android application that uses Teleg
 
 ---
 
-## 👤 About the Developer
-
-```text
-┃ ┏━━━━━━━━━━━━━━━━━┓
-┃ ┃
-┃ ┃ Name ➳ 𝐃𝐚𝐫𝐤𝐛𝐨𝐲 ✅
-┃ ┃ Skills ➳ 𝐄𝐭𝐡𝐢𝐜𝐚𝐥 𝐇𝐚𝐜𝐤𝐢𝐧𝐠,
-┃ ┃ Penetration Testing, Web
-┃ ┃ Development, AI/ML, Full
-┃ ┃ Stack, Automation
-┃ ┃ Location ➳ 𝐃𝐢𝐠𝐢𝐭𝐚𝐥 𝐔𝐧𝐢𝐯𝐞𝐫𝐬𝐞
-┃ ┃
-┃ ┗━━━━━━━━━━━━━━━━━┛
-┃ ┏━━━━━━━[ʙᴏᴛꜱ]━━━━━━┓
-┃ ┃
-┃ ┃ ➡️ 𝗕𝗢𝗧 𝟭 ➳ https://t.me/stormroxbot
-┃ ┃ ➡️ 𝗕𝗢𝗧 𝟮 ➳ https://t.me/infinitysxbot
-┃ ┃
-┃ ┗━━━━━━━━━━━━━━━━━┛
-┃ ┏━━━━━━━━━━━━━━━━━┓
-┃ ┃
-┃ ┃ ➡️Python ➳ ■■■■□
-┃ ┃ 
-┃ ┃ ➡️JavaScript ➳ ■■■□□
-┃ ┃ 
-┃ ┃ ➡️Kotlin ➳ ■■■■□
-┃ ┃ 
-┃ ┃ ➡️Php ➳ ■■□□□
-┃ ┃
-┃ ┗━━━━━━━━━━━━━━━━━┛
-```
 
 ### 🌐 Connect with Me
 [![Instagram](https://img.shields.io/badge/Instagram-%40dark____336-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/dark__336)
