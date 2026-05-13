@@ -31,8 +31,12 @@ Tele Cloud is built using modern and experimental Android paradigms:
 
 For security reasons, NO API keys or Keystore signatures are hardcoded in this repository. To build this project yourself, you must configure your local environment:
 
+### 1. Telegram API Keys
+You must provide your own Telegram API credentials.
 1. Obtain your `API ID` and `API HASH` from [my.telegram.org](https://my.telegram.org).
-2. The app's UI will prompt you to enter them securely on your first launch (they are safely stored in Android SharedPreferences).
+2. Open `app/src/main/java/com/darkk/tele/MainActivity.kt`.
+3. Locate the variables `apiId` and `apiHash` inside the `CloudRoot` composable (around line 222).
+4. Replace `"YOUR_API_ID_HERE"` and `"YOUR_API_HASH_HERE"` with your actual keys.
 
 ### Signing the APK (for Release)
 
